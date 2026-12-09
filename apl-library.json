@@ -1,20 +1,20 @@
 {
-  "name": "fritzconnection",
-  "package": "fritzconnection",
-  "version": "1.0.0",
-  "title": "مكتبة fritzconnection — مكتبة fritzconnection للغة APL للغة APL",
-  "description": "مكتبة fritzconnection للغة APL. كلمات عربية للغة APL تلف حزمة fritzconnection.",
-  "entry": "fritzconnection_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fritzconnection"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fritzconnection"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fritzconnection"
+ "name": "fritzconnection",
+ "package": "fritzconnection",
+ "version": "1.0.0",
+ "title": "مكتبة fritzconnection للغة APL",
+ "description": "مكتبة fritzconnection للغة APL. كلمات عربية للغة APL تلف حزمة fritzconnection.",
+ "entry": "fritzconnection_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fritzconnection"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fritzconnection"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fritzconnection"
 }
