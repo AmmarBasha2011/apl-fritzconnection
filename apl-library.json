@@ -3,7 +3,7 @@
  "package": "fritzconnection",
  "version": "1.0.0",
  "title": "مكتبة fritzconnection للغة APL",
- "description": "مكتبة fritzconnection للغة APL. كلمات عربية للغة APL تلف حزمة fritzconnection.",
+ "description": "التعامل مع راوتر FRITZ!Box بأسماء عربية: طباعة الحالة وتنفيذ الأوامر.",
  "entry": "fritzconnection_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
