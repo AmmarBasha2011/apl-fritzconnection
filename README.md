@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة fritzconnection للغة APL
 
 مكتبة fritzconnection للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fritzconnection`.
